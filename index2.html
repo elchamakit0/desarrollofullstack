@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Tienda – eCommerce Base</title>
+  <meta name="description" content="Plantilla base eCommerce en HTML y CSS puro." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container topbar">
+      <a class="brand" href="#">
+        <span class="logo">M</span><span>7 Velos</span>
+      </a>
+
+      <div class="actions">
+        <button class="icon-btn">👤</button>
+        <button class="icon-btn">♡</button>
+        <button class="icon-btn">🛒<span class="cart-count">0</span></button>
+      </div>
+    </div>
+
+    <div class="container">
+      <nav>
+        <a class="pill active" href="#">Destacados</a>
+        <a class="pill" href="#">Nuevos</a>
+        <a class="pill" href="#">Ofertas</a>
+        <a class="pill" href="#">Electrónica</a>
+        <a class="pill" href="#">Moda</a>
+        <a class="pill" href="#">Hogar</a>
+        <a class="pill" href="#">Deportes</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="container hero">
+    <div>
+      <span class="badge">Envíos 24-48h</span>
+      <h1>Compra fácil, rápido y seguro.</h1>
+      <p>Vino hecho a pulso, zaranda, greda y corazón</p>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+        <button>Ver productos</button>
+      </div>
+    </div>
+    <div>
+      <img src="https://via.placeholder.com/640x360?text=Banner" alt="Banner promocional" />
+    </div>
+  </section>
+
+  <!-- GRID -->
+  <main class="container layout">
+    <section>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://via.placeholder.com/600?text=Auriculares" alt="Auriculares Bluetooth" />
+          </div>
+          <div class="card-body">
+            <span class="badge">2024</span>
+            <h3 class="title">Vino 7 Velos</h3>
+            <p class="muted">Cepa Pais</p>
+          </div>
+          <div class="card-foot">
+            <span class="price">$49.90</span>
+            <div class="qty">
+              <input type="number" min="1" value="1" />
+              <button>Añadir</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://via.placeholder.com/600?text=Zapatillas" alt="Zapatillas urbanas" />
+          </div>
+          <div class="card-body">
+            <span class="badge">Moda</span>
+            <h3 class="title">Zapatillas Urbanas</h3>
+            <p class="muted">Comodidad diaria con suela ligera.</p>
+            <div class="rating"><span class="stars">★★★★☆</span><span class="muted">(4.2)</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="price">$89.00</span>
+            <div class="qty">
+              <input type="number" min="1" value="1" />
+              <button>Añadir</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- NEWSLETTER -->
+  <section class="container newsletter">
+    <strong>Suscríbete y recibe descuentos</strong>
+    <p class="muted">Noticias de nuevos productos, ofertas y más.</p>
+    <form style="display:flex;gap:.6rem;flex-wrap:wrap">
+      <input type="email" placeholder="tu@correo.com" required />
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="brand"><span class="logo">M</span><span>Mi Tienda</span></div>
+        <p class="muted">Plantilla base en HTML puro para iniciar tu eCommerce.</p>
+      </div>
+      <div>
+        <h5>Compañía</h5>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+          <li><a href="#">Quiénes somos</a></li>
+          <li><a href="#">Trabaja con nosotros</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Ayuda</h5>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+          <li><a href="#">Soporte</a></li>
+          <li><a href="#">Envíos y devoluciones</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container copyright">© 2025 Mi Tienda. Todos los derechos reservados.</div>
+  </footer>
+
+</body>
+</html>
